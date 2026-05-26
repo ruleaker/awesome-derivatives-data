@@ -1,4 +1,4 @@
-# Awesome Derivatives Data [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Derivatives Data [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Lint](https://github.com/ruleaker/awesome-derivatives-data/actions/workflows/lint.yml/badge.svg)](https://github.com/ruleaker/awesome-derivatives-data/actions/workflows/lint.yml)
 
 > A curated list of resources for crypto derivatives data — funding, open interest, basis, liquidations, options, and microstructure.
 
