@@ -22,8 +22,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 
 ## Exchange APIs — Spot & Perp
 
-- [Binance Futures API](https://binance-docs.github.io/apidocs/futures/en/) - USDⓈ-
-- M and COIN-M perp endpoints; deepest liquidity venue.
+- [Binance Futures API](https://binance-docs.github.io/apidocs/futures/en/) - USDⓈ-M and COIN-M perp endpoints; deepest liquidity venue.
 - [Bybit V5 API](https://bybit-exchange.github.io/docs/v5/intro) - Unified API across spot/linear/inverse/options.
 - [OKX V5 API](https://www.okx.com/docs-v5/en/) - Spot, perps, futures, options on one unified account model.
 - [Deribit API](https://docs.deribit.com/) - Reference venue for crypto options; clean ws + JSON-RPC.
@@ -129,7 +128,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Crypto bot framework with futures mode.
 - [Backtrader](https://github.com/mementum/backtrader) - Classic Python backtester; community-extended for crypto.
 - [Lean (QuantConnect)](https://github.com/QuantConnect/Lean) - C#/Python engine; supports crypto futures.
-- [python-binance](https://github.com/sammchardy/python-binance) - Maintained Binance SDK including futures.
+[python-binance](https://github.com/sammchardy/python-binance) - Maintained Binance SDK including futures.
 - [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Hyperliquid SDK.
 - - [hyperliquid-funding-rates](https://github.com/dexlytrade/hyperliquid-funding-rates) - Zero-dependency Python CLI for live Hyperliquid funding, open interest and 24h volume from the public API.
 - [dydx-v4-client-py](https://github.com/dydxprotocol/v4-clients) - Official dYdX v4 SDKs (Python, TS, Rust).
