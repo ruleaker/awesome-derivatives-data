@@ -128,9 +128,9 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Crypto bot framework with futures mode.
 - [Backtrader](https://github.com/mementum/backtrader) - Classic Python backtester; community-extended for crypto.
 - [Lean (QuantConnect)](https://github.com/QuantConnect/Lean) - C#/Python engine; supports crypto futures.
-[python-binance](https://github.com/sammchardy/python-binance) - Maintained Binance SDK including futures.
+- [python-binance](https://github.com/sammchardy/python-binance) - Maintained Binance SDK including futures.
 - [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Hyperliquid SDK.
-- - [hyperliquid-funding-rates](https://github.com/dexlytrade/hyperliquid-funding-rates) - Zero-dependency Python CLI for live Hyperliquid funding, open interest and 24h volume from the public API.
+- [hyperliquid-funding-rates](https://github.com/dexlytrade/hyperliquid-funding-rates) - Zero-dependency Python CLI for live Hyperliquid funding, open interest and 24h volume from the public API.
 - [dydx-v4-client-py](https://github.com/dydxprotocol/v4-clients) - Official dYdX v4 SDKs (Python, TS, Rust).
 - [tardis-python](https://github.com/tardis-dev/tardis-python) - Client for Tardis historical OB/trades.
 - [coinglass-api](https://github.com/dineshpinto/coinglass-api) - Community Python wrapper for Coinglass.
