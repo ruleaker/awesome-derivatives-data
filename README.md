@@ -90,6 +90,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [Glassnode Derivatives Studio](https://studio.glassnode.com/categories/derivatives) - On-chain-aware derivatives analytics.
 - [The Block — Data Dashboard](https://www.theblock.co/data/crypto-markets/futures) - Curated charts for derivatives markets.
 - [Checkonchain](https://charts.checkonchain.com/) - Free dashboards including derivatives composites.
+- [CoinBoss](https://www.coinboss.com/) - Free real-time liquidations, open interest, funding rates, and long/short ratio dashboard aggregated across Binance, OKX, Bybit, Bitget, Gate, HTX, and more.
 
 ## Orderbook & Microstructure Data
 
