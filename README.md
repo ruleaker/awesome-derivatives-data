@@ -133,6 +133,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [dydx-v4-client-py](https://github.com/dydxprotocol/v4-clients) - Official dYdX v4 SDKs (Python, TS, Rust).
 - [tardis-python](https://github.com/tardis-dev/tardis-python) - Client for Tardis historical OB/trades.
 - [coinglass-api](https://github.com/dineshpinto/coinglass-api) - Community Python wrapper for Coinglass.
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 ## Related Awesome Lists
 
