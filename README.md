@@ -53,6 +53,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [Bybit — Account Ratio](https://bybit-exchange.github.io/docs/v5/market/long-short-ratio) - Per-symbol long/short account ratio.
 - [OKX — Position Information](https://www.okx.com/docs-v5/en/#rest-api-trade-get-positions) - Per-account position endpoint.
 - [CME — Commitments of Traders (COT)](https://www.cftc.gov/MarketReports/CommitmentsofTraders/) - Regulated BTC/ETH futures positioning by category.
+- [PerpMeter — Profitable trader positioning](https://perpmeter.com) — Hyperliquid positioning of profitable SOL and BTC traders, split by cohort, with free JSON feeds.
 
 ## Liquidations
 
