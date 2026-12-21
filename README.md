@@ -63,6 +63,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [Bybit Liquidation WS](https://bybit-exchange.github.io/docs/v5/websocket/public/liquidation) - Real-time liquidations by symbol.
 - [datamish.com](https://datamish.com/) - Bitfinex-focused position + liquidation tracker.
 - [Parsec Finance](https://parsec.fi/) - On-chain perp liquidation monitoring (GMX, dYdX, etc.).
+- [LiqSonar](https://liqsonar.com/liquidations) - Liquidations by coin across Binance, Bybit and OKX, with an estimated liquidation map and a free daily CSV under CC BY 4.0 ([liquidations-data](https://github.com/liqsonar/liquidations-data)).
 
 ## Basis & Term Structure
 
