@@ -53,6 +53,7 @@ Companion list: [awesome-macro-liquidity](https://github.com/ruleaker/awesome-ma
 - [Bybit — Account Ratio](https://bybit-exchange.github.io/docs/v5/market/long-short-ratio) - Per-symbol long/short account ratio.
 - [OKX — Position Information](https://www.okx.com/docs-v5/en/#rest-api-trade-get-positions) - Per-account position endpoint.
 - [CME — Commitments of Traders (COT)](https://www.cftc.gov/MarketReports/CommitmentsofTraders/) - Regulated BTC/ETH futures positioning by category.
+- [HyperWhale Wallet Checker](https://hyperwhale.xyz/check) - Read-only client-side Hyperliquid L1 wallet auditor that deduplicates 24h order IDs (`<=50`) and flags multi-pair hedgers (`>18`) to separate directional positioning from market-maker quoting loops.
 
 ## Liquidations
 
